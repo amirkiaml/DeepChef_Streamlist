@@ -1,0 +1,8 @@
+*.csv
+*.pkl
+*.parquet
+
+.streamlit/
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
