@@ -59,8 +59,8 @@ st.title("DeepChef")
 st.subheader("A Modern Recipe Recommender")
 
 st.write(
-    "👨‍🍳 **DeepChef** is a recommender system created by "
-    "[Amir Kiani](https://linkedin.com/in/amirhossein-kiani) "
+    "👨‍🍳 **DeepChef** is a recommender system created in 2023 by "
+    "[Amir Kiani](https://linkedin.com/in/amirh-kiani), as a capstone project for the BrainStation Data Science Bootcamp "
     "that uses user prompts consisting of ingredients, recipe instructions and even themes, "
     "and retrieves recipes from food.com that are most similar to the prompt. "
     "This app uses OpenAI's semantic embedding models on the text data of a sample of "
